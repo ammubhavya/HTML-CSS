@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Full Layout Example</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+
+        /* Header */
+        .header {
+            background: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 32px;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            display: flex;
+            background: #222;
+            padding: 10px;
+        }
+
+        .navbar div {
+            color: white;
+            margin-right: 20px;
+            cursor: pointer;
+        }
+
+        /* Layout row */
+        .row {
+            display: flex;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 20%;
+            background: #f0f0f0;
+            padding: 20px;
+            height: 500px;
+        }
+
+        /* Main Content */
+        .content {
+            width: 80%;
+            padding: 25px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 18px;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="header">My Website Layout</div>
+
+<div class="navbar">
+    <div>Home</div>
+    <div>About</div>
+    <div>Services</div>
+    <div>Contact</div>
+</div>
+
+<div class="row">
+    <div class="sidebar">
+        <h3>Sidebar Menu</h3>
+        <p>Dashboard</p>
+        <p>Profile</p>
+        <p>Settings</p>
+        <p>Logout</p>
+    </div>
+
+    <div class="content">
+        <h2>Main Content Area</h2>
+        <p>
+            This is where all the main content goes. You can add text, images, 
+            forms, tables, cards, and anything inside this section.
+        </p>
+
+        <h3>Example Section</h3>
+        <p>
+            Divs are the building blocks of every web layout.
+            Using flexbox, grid, padding, and margins, you can design any structure.
+        </p>
+    </div>
+</div>
+
+<div class="footer">© 2025 My Website | All Rights Reserved</div>
+
+</body>
+</html>
+
+
+<!---------------------------------------------->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cards Layout</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f7f7f7;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 40px 0;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 33%;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #333;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1 style="text-align:center;">Our Features</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Fast Performance</h3>
+            <p>Our system is optimized for high speed and efficiency with clean UI design.</p>
+        </div>
+
+        <div class="card">
+            <h3>User Friendly</h3>
+            <p>A simple and modern interface designed for easy user experience.</p>
+        </div>
+
+        <div class="card">
+            <h3>Secure System</h3>
+            <p>We use strong security protocols to protect user data and privacy.</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
